@@ -6,6 +6,51 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <header>
+
+        
+
+    </header>
+
+    <main> 
+        <h1>About</h1> <!--para agregar audios a una pagina web, con control-->
+        <video width="320" height="240" controls>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <p>Little Lemon</p>
+        <audio loop controls>
+            <source src="music.ogg" type="audio/ogg">
+        </audio>
+
+        <h1>Sing up</h1>
+        <form>
+
+            <div>
+                <label for="user_first_name">First Name</label>
+                <input type="text" id="user_first_name" name="user_firs_name">
+            </div>
+            <div>
+                <label for="user_last_name">Last Name</label>
+                <input type="text" id="user_last_name" name="user_last_name">
+            </div>
+            <div>
+                <label for="user_email">Email</label>
+                <input type="text" id="user_email" name="user_email">
+            </div>
+            <div>
+                <label for="user_password">Password</label>
+                <input type="text" id="user_password" name="user_password">
+            </div>
+            <div>
+                <label for="user_confirm_password">Confirm Password</label>
+                <input type="text" id="user_confirm_password" name="user_confirm_password">
+            </div>
+            <div>
+                <button type="submit">Sing Up</button>
+            </div>
+
+        </form>
+
+    </main>
 </body>
 </html>
